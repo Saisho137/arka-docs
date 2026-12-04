@@ -16,15 +16,58 @@
   }
 }
 
+.intro {
+  max-width: 46rem;
+  margin: 0 auto 2rem;
+  font-size: 1.125rem;
+}
+
 .buttons {
   display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
   align-items: center;
   justify-content: center;
 }
 
-.features {
-  display: flex;
-  align-items: center;
-  padding: 2rem 0;
-  width: 100%;
+/* Outline in the hero's own text color (white on light, black on dark): Infima's outline
+   secondary turns light gray on the dark theme's light-blue hero */
+.ghostButton {
+  border: 2px solid currentColor;
+  background: transparent;
+  color: inherit;
+
+  &:hover {
+    background: color-mix(in srgb, currentColor 12%, transparent);
+    color: inherit;
+  }
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.sectionAlt {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.lead {
+  max-width: 46rem;
+  font-size: 1.125rem;
+}
+
+.problemTitle {
+  font-size: 1.1rem;
+}
+
+.diagram {
+  display: block;
+  margin: 2rem 0 1rem;
+
+  & img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--ifm-global-radius);
+  }
 }
