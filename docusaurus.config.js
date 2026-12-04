@@ -85,8 +85,8 @@ const config = {
             label: 'Documentación',
           },
           {
-            href: 'https://github.com/AceleraTI',
-            label: 'GitHub',
+            href: 'https://github.com/Saisho137/Arka',
+            label: 'Código en GitHub',
             position: 'right',
           },
         ],
@@ -108,6 +108,10 @@ const config = {
               {
                 label: 'Microservicios',
                 to: '/docs/microservicios',
+              },
+              {
+                label: 'Código en GitHub',
+                href: 'https://github.com/Saisho137/Arka',
               },
             ],
           },
