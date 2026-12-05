@@ -1,43 +1,14 @@
-# Website
+# Arka Docs
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Documentación técnica de [Arka](https://github.com/Saisho137/Arka), plataforma de e-commerce B2B: contexto de negocio, arquitectura, microservicios, eventos con Kafka, endpoints y cómo levantar el sistema.
 
-Sitio publicado en: https://saisho137.github.io/arka-docs/
+**Sitio:** https://saisho137.github.io/arka-docs/
 
-## Installation
+Los documentos son archivos Markdown en `docs/` que [Docusaurus](https://docusaurus.io/) renderiza como sitio estático. Cada push a `main` lo publica en GitHub Pages con GitHub Actions.
 
-```bash
-yarn
-```
-
-## Local Development
+## Desarrollo local
 
 ```bash
-yarn start
+npm install
+npm start
 ```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```bash
-yarn build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
